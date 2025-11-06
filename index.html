@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Belleza Total - Paula García Perilla</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 🌸 Banner principal -->
+  <header class="banner">
+    <div class="overlay">
+      <h1 id="titulo">💄 Belleza Total -  Paula García Perilla</h1>
+      <p id="slogan">Resalta tu belleza con productos profesionales</p>
+      <button id="explorar-btn">✨ Explorar Productos</button>
+    </div>
+  </header>
+
+  <!-- 🌎 Controles de idioma y filtro -->
+  <section class="controles">
+    <div class="filtro">
+      <label id="lblCategoria" for="categoria">Filtrar por categoría:</label>
+      <select id="categoria">
+        <option value="todos">Todos</option>
+        <option value="Base">Base</option>
+        <option value="Labios">Labios</option>
+        <option value="Ojos">Ojos</option>
+      </select>
+    </div>
+
+    <div class="idioma-carrito">
+  <div class="idioma">
+    <label for="idiomaSelect">🌐 Idioma:</label>
+    <select id="idiomaSelect">
+      <option value="es">Español</option>
+      <option value="en">English</option>
+      <option value="fr">Français</option>
+      <option value="zh">中文</option>
+    </select>
+  </div>
+
+  <button id="cart-icon" class="cart-icon">
+    🛍️ <span id="contador-mini">0</span>
+  </button>
+</div>
+  </section>
+
+  <!-- 💅 Productos -->
+  <main>
+    <div id="productos"></div>
+
+    <!-- 🛒 Carrito -->
+    <div class="carrito">
+      <h2 id="tituloCarrito">🧾 Carrito de Compras (<span id="cantidad-carrito">0</span>)</h2>
+      <ul id="lista-carrito"></ul>
+      <p><strong id="textoTotal">Total: <span id="total">$0.00</span></strong></p>
+      <button class="vaciar" id="btnVaciar">Vaciar Carrito</button>
+      <button id="finalizar">✅ Finalizar Compra</button>
+    </div>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>

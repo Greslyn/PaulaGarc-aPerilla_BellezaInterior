@@ -1,0 +1,243 @@
+/* ======== GENERAL ======== */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #fff5f8;
+  color: #333;
+  padding: 0;
+  margin: 0;
+  text-align: center;
+}
+
+/* ======== HERO BANNER ======== */
+.banner {
+  position: relative;
+  background-image: url("https://www.lorealparisusa.com/-/media/project/loreal/brand-sites/oap/americas/us/beauty-magazine/2024/aug/banner-glam-makeup-look-tutorial-desktop.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.banner .overlay {
+  background: rgba(0, 0, 0, 0.45);
+  color: #fff;
+  padding: 50px 30px;
+  border-radius: 10px;
+}
+
+.banner h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.banner p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.banner button {
+  background-color: #d63384;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+.banner button:hover {
+  background-color: #b3266b;
+}
+
+/* ======== CONTROLES ======== */
+.controles {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+  background: #fff;
+}
+
+select {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #d63384;
+  color: #d63384;
+}
+
+/* ======== PRODUCTOS ======== */
+#productos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px;
+}
+
+.producto {
+  border: 2px solid #f8c8dc;
+  background: #fff;
+  border-radius: 10px;
+  padding: 12px;
+  width: 220px;
+  box-shadow: 0 4px 10px rgba(214, 51, 132, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.producto:hover {
+  transform: scale(1.03);
+}
+
+.producto img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.producto h3 {
+  color: #d63384;
+}
+
+/* ======== BOTONES ======== */
+button {
+  background-color: #d63384;
+  border: none;
+  color: white;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background-color: #b3266b;
+}
+
+/* ======== CARRITO ======== */
+.carrito {
+  margin: 50px auto;
+  padding: 25px 30px;
+  background: linear-gradient(180deg, #fff0f6 0%, #ffe1ec 100%);
+  border-radius: 18px;
+  display: inline-block;
+  text-align: left;
+  box-shadow: 0 8px 25px rgba(214, 51, 132, 0.15);
+  max-width: 400px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.carrito:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(214, 51, 132, 0.25);
+}
+
+.carrito h2 {
+  background: linear-gradient(90deg, #d63384, #ff66a3);
+  color: white;
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  margin-top: 0;
+  margin-bottom: 15px;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(214, 51, 132, 0.25);
+}
+
+.carrito ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 220px;
+  overflow-y: auto;
+  background: white;
+  border-radius: 10px;
+  padding: 10px 15px;
+  border: 1px solid #ffd2e0;
+}
+
+.carrito li {
+  padding: 8px 0;
+  border-bottom: 1px dashed #f5c6d9;
+  font-size: 0.95rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.carrito li:last-child {
+  border-bottom: none;
+}
+
+.carrito strong {
+  display: block;
+  text-align: right;
+  font-size: 1.1rem;
+  margin-top: 10px;
+  color: #b3266b;
+}
+
+/* Botones dentro del carrito */
+.carrito button {
+  width: 48%;
+  font-weight: 600;
+}
+
+.vaciar {
+  background: #e63946;
+  box-shadow: 0 3px 8px rgba(230, 57, 70, 0.3);
+}
+
+#finalizar {
+  background: linear-gradient(90deg, #28a745, #63e6be);
+  box-shadow: 0 3px 8px rgba(40, 167, 69, 0.3);
+}
+
+/* ======== ANIMACIÓN AL AGREGAR PRODUCTO ======== */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
+
+.agregado {
+  animation: pulse 0.4s ease;
+}
+/* ======== ICONO DE CARRITO MINI ======== */
+.idioma-carrito {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.cart-icon {
+  background-color: #d63384;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 8px 15px;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: background 0.3s ease;
+}
+
+.cart-icon:hover {
+  background-color: #b3266b;
+}
+
+#contador-mini {
+  background: white;
+  color: #d63384;
+  border-radius: 50%;
+  font-weight: bold;
+  padding: 2px 7px;
+  font-size: 0.9rem;
+}
+
